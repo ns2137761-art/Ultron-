@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Futuristic voice-first AI personal assistant with Tamil, English, and Tanglish support, custom assistant naming, guided permissions, local Room memory, and device control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

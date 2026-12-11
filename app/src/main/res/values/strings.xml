@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="boot_init_core">Initializing neural core...</string>
+    <string name="boot_init_voice">Calibrating bilingual voice bus (EN / TA)...</string>
+    <string name="boot_init_vault">Mounting encrypted local vault...</string>
+    <string name="boot_status_online">SYSTEMS ONLINE</string>
+    <string name="onboarding_title">System Calibration</string>
+    <string name="onboarding_subtitle">Authorize capabilities so your assistant can hear, speak, and control your device.</string>
+    <string name="grant_all_permissions">Grant All Guided</string>
+    <string name="continue_to_console">Enter Console</string>
+    <string name="nav_home">Console</string>
+    <string name="nav_history">History</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_settings">Settings</string>
+    <string name="mic_content_description">Tap orb to talk or interrupt</string>
+    <string name="send_command_description">Send text command</string>
+    <string name="input_placeholder">Type or speak in English, Tamil, or Tanglish...</string>
+    <string name="confirm_action_title">Security Confirmation</string>
+    <string name="confirm_button">Confirm &amp; Execute</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="play_policy_note">Note: For personal sideloaded APK use, you can grant extra system access like Accessibility, Notification Listener, and Overlay directly in Android Settings.</string>
+</resources>
